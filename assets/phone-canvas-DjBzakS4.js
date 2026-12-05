@@ -1,0 +1,1 @@
+var e=!1;function t(t){e=t}function n(t,n){let r=document.createElement(`canvas`),i=e&&Math.max(t,n)>=1024?.5:1;return r.width=Math.max(1,Math.round(t*i)),r.height=Math.max(1,Math.round(n*i)),i!==1&&(r.getContext(`2d`)?.scale(i,i),r.dataset.half=`1`),r}export{t as n,n as t};
