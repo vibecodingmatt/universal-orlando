@@ -1,0 +1,1 @@
+import{n as e,t}from"./toon-host-DbskT_e-.js";import{t as n}from"./ioa-toon-sweethaven-mats-SwkhcOmD.js";var r=[-215.8,802.8],i=i=>e(`toon-sweethaven`,`ioa-toon-sweethaven`,i,()=>n(),t()?e=>{let t=e.geometry.boundingBox;return!!t&&r[0]>t.min.x-4&&r[0]<t.max.x+4&&r[1]>t.min.z-4&&r[1]<t.max.z+4}:void 0);export{i as load};

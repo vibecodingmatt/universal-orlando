@@ -1,0 +1,1 @@
+import{t as e}from"./poe-kit-BVadMtcH.js";import{r as t,t as n}from"./ioa-gate-mats-D3R1ey84.js";var r=r=>e(`poe-gate`,{keys:t,named:Object.fromEntries(Object.entries(n).map(([e,t])=>[e,()=>t()]))},r);export{r as load};

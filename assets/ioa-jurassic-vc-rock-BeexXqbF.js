@@ -1,0 +1,1 @@
+export{y as rockMaterial,S as sculptRockAsync}from"./ioa-jurassic-vc-rock-DRFyOgEa.js";

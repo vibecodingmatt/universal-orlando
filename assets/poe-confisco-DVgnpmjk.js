@@ -1,0 +1,1 @@
+import{n as e,t}from"./ioa-poe-confisco-mats-CccVRR-s.js";import{t as n}from"./poe-kit-BVadMtcH.js";var r=r=>n(`poe-confisco`,{keys:e,named:Object.fromEntries(Object.entries(t).map(([e,t])=>[e,()=>t()]))},r);export{r as load};

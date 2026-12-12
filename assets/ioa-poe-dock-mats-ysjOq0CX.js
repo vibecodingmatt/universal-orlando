@@ -1,0 +1,1 @@
+import{c as e}from"./three.webgpu-C2oKQB0E.js";function t(t){let n=t=>new e({vertexColors:!0,roughness:t,metalness:0}),r;try{r=t?.has(`wood-planks`)?t.get(`wood-planks`,{mapping:`triplanar`,vertexTint:!0}):n(.88)}catch{r=n(.88)}let i=new e({vertexColors:!0,roughness:.08,metalness:.1});return i.name=`ioa-poe-dock-glass`,{wood:r,paint:n(.55),glass:i}}export{t};

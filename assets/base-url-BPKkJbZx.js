@@ -1,0 +1,1 @@
+import{n as e,t}from"./asset-route-BqufAKe3.js";import{I as n}from"./three.core-Jmo8QG0i.js";var r=t,i=e;if(r(`/assets/x`)!==`/assets/x`){let e=globalThis.fetch.bind(globalThis);globalThis.fetch=(t,n)=>e(typeof t==`string`?r(t):t instanceof URL?r(t.href):t,n),n.setURLModifier(r)}export{r as n,i as t};

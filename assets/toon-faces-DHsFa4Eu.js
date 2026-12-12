@@ -1,0 +1,1 @@
+import{t as e}from"./ioa-toon-blondie-faces-mats-_44iETD-.js";import{n as t,t as n}from"./toon-host-DbskT_e-.js";var r=new Set([`ioa-toon-blondie-faces-paint-far`,`ioa-toon-blondie-faces-snuffy-page`]),i=i=>t(`toon-faces`,`ioa-toon-blondie-faces`,i,t=>e(t.ground),n()?e=>r.has(e.name.replace(/_\d+$/,``)):void 0);export{i as load};

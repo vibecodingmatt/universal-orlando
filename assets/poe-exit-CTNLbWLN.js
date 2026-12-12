@@ -1,0 +1,1 @@
+import{t as e}from"./poe-kit-BVadMtcH.js";import{r as t,t as n}from"./ioa-exit-flanks-mats-Czm17Pn2.js";var r=r=>e(`poe-exit`,{keys:t,named:Object.fromEntries(Object.entries(n).map(([e,t])=>[e,()=>t()]))},r);export{r as load};
