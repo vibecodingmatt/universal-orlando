@@ -1,0 +1,1 @@
+import{t as e}from"./baked-place-v64X--Su.js";import{t}from"./std-mat-DRvCnXZM.js";import{t as n}from"./volcano-lockers-place-BiVCZ5nD.js";async function r(r){let i=await e({place:`vb-lockers`,renderer:r.renderer,gltf:r.gltf,phone:r.phone,factory:t()}),a=n(i.group,!!r.phone);return r.scene.add(a),a.updateMatrixWorld(!0),{baked:i,group:a,update:()=>{}}}export{r as load};

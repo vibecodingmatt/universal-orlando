@@ -1,0 +1,1 @@
+export{t as attachPaddock,n as attachPhotoAnimals}from"./ioa-jurassic-photo-animals-DsRlhRpv.js";

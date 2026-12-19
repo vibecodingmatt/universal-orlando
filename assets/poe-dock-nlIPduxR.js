@@ -1,0 +1,1 @@
+import{t as e}from"./poe-kit-C6uMlbx0.js";import{t}from"./ioa-poe-dock-mats-BhbovL_m.js";var n=n=>e(`poe-dock`,{keys:t,named:{}},n);export{n as load};

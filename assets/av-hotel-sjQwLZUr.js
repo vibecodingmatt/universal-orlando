@@ -1,0 +1,1 @@
+import{t as e}from"./resort-section-SPILRQJO.js";var t=t=>e(t,`av-hotel`);export{t as load};

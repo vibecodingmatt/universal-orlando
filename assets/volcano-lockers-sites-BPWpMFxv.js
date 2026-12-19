@@ -1,0 +1,1 @@
+var e=9.65,t=[{id:`east`,x:-188.83,z:1730.72,bearing:271,floor:8.6},{id:`west`,x:-407.32,z:1659.35,bearing:160.8,floor:9.43},{id:`river`,x:-522.88,z:1776.83,bearing:76.4,floor:10.66},{id:`rain`,x:-389.4,z:1946.7,bearing:319,floor:11.07}];export{e as n,t};

@@ -1,0 +1,1 @@
+import{t as e}from"./resort-section-SPILRQJO.js";var t=t=>e(t,`cb-south`);export{t as load};

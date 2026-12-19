@@ -1,0 +1,1 @@
+import{t as e}from"./ioa-marvel-cafe4-mats-Lg4grBin.js";import{t}from"./marvel-host-B5AIOLsh.js";var n=n=>t(`marvel-cafe4`,`ioa-marvel-cafe4`,(t,n)=>e(t,n.ground),n);export{n as load};

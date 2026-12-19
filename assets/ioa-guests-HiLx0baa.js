@@ -1,0 +1,1 @@
+var e=(()=>{try{return new URLSearchParams(location.search).get(`ioaGuests`)}catch{return null}})(),t=e===`on`||e!==`off`,n=e=>e.startsWith(`ioa-`),r=e=>!t&&n(e);export{r as n,t};

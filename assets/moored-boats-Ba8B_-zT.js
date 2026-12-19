@@ -1,0 +1,1 @@
+export{t as MooredBoats}from"./moored-boats-DRuv78bt.js";

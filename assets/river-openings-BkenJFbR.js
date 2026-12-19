@@ -1,0 +1,1 @@
+export{i as openShell}from"./river-openings-B-hB-Dk8.js";

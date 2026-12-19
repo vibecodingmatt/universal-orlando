@@ -1,0 +1,1 @@
+import{t as e}from"./marvel-host-B5AIOLsh.js";import{t}from"./ioa-marvel-spidey-mats-CCF82SqC.js";var n=n=>e(`marvel-spidey`,`ioa-marvel-spidey`,(e,n)=>t(e,n.ground),n);export{n as load};

@@ -1,0 +1,1 @@
+import{n as e}from"./toon-host-lDjiFBkW.js";import{t}from"./ioa-toon-north-mats-NuJRDqiC.js";var n=n=>e(`toon-north`,`ioa-toon-north`,n,()=>t());export{n as load};

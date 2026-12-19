@@ -1,0 +1,1 @@
+import{t as e}from"./poe-kit-C6uMlbx0.js";import{n as t,r as n,t as r}from"./ioa-poe-defotos-mats-DZ-q3mQp.js";var i=i=>e(`poe-defotos`,{keys:t,named:{...Object.fromEntries(Object.entries(r).map(([e,t])=>[e,()=>t()])),"ioa-poe-defotos-shop":e=>{if(!e.map)throw Error(`poe-defotos: the shop without its map`);return n(e.map)}}},i);export{i as load};

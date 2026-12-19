@@ -1,0 +1,1 @@
+import{t as e}from"./marvel-host-B5AIOLsh.js";import{t}from"./ioa-marvel-street-mats-SSZx1few.js";var n=n=>e(`marvel-street`,`ioa-marvel-street`,e=>t(e),n);export{n as load};

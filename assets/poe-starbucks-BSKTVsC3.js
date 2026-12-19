@@ -1,0 +1,1 @@
+import{t as e}from"./poe-kit-C6uMlbx0.js";import{n as t,t as n}from"./ioa-poe-starbucks-mats-CXnOZhLJ.js";var r=r=>e(`poe-starbucks`,{keys:t,named:Object.fromEntries(Object.entries(n).map(([e,t])=>[e,()=>t()]))},r);export{r as load};
