@@ -1,0 +1,1 @@
+export{t as FROST_CLIPS,n as FROST_OWN,r as FrostVoice}from"./halloween-frost-voice-DD-Elrks.js";

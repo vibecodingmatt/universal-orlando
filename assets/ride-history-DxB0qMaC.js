@@ -1,0 +1,1 @@
+var e=`uo.ridden.v1`,t;function n(){if(!t){t=new Set;try{let n=JSON.parse(localStorage.getItem(e)??`[]`);if(Array.isArray(n))for(let e of n)typeof e==`string`&&t.add(e)}catch{}}return t}var r=e=>n().has(e);function i(t){let r=n();if(!r.has(t)){r.add(t);try{localStorage.setItem(e,JSON.stringify([...r]))}catch{}}}export{r as n,i as t};

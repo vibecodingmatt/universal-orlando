@@ -1,0 +1,1 @@
+function e(e,t){e.dispose();let n=e.geometry;`isBatchedMesh`in e||n.userData.shared||t?.has(n)||(t?.add(n),n.dispose())}export{e as t};

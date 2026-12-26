@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/universal-orlando/favicon.svg" type="image/svg+xml" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#071936" />
+    <title>Universal Orlando 3D · Quest</title>
+    <style>:root{color-scheme:dark;--night:#071429;--pool:#76f0df;--ice:#bdcee6;--line:#30425c;--sun:#ffbc78}*{box-sizing:border-box}body{background:var(--night);color:#f7fbff;margin:0;font:18px/1.45 system-ui,sans-serif}#view{position:fixed;inset:0}#view canvas{display:block}main{background:var(--night);isolation:isolate;min-height:100svh;position:relative;overflow:hidden}.wrap{width:min(88%,1240px);margin:auto}header,.brand,.flat,.row,.scores,.two,summary{align-items:center;display:flex}header{justify-content:space-between;padding-top:clamp(18px,4vh,52px)}.brand,.flat{color:#fff;gap:12px;font-size:17px;font-weight:600;text-decoration:none}.brand svg{width:38px;color:var(--pool)}.flat{background:#081b3780;border:1px solid #fff5;border-radius:30px;min-height:46px;padding:10px 18px}.flat svg{width:19px}.hero{isolation:isolate;background:#071936;padding-bottom:clamp(64px,10vh,116px);position:relative}.sky{z-index:-3;width:auto;height:100%;position:absolute;top:0;right:max(50vw - 790px,-7%);mask-image:linear-gradient(90deg,#0000,#000 16% 92%,#0000)}.hero:before,.hero:after{content:"";pointer-events:none;z-index:-1;position:absolute;inset:0}.hero:before{background:linear-gradient(90deg,#07162f 0%,#07162fd9 25%,#07162f00 61%),linear-gradient(#071936 0%,#0000 19%)}.hero:after{background:linear-gradient(transparent 74%,var(--night) 100%)}#web{background:var(--pool);color:var(--night);border-radius:36px;align-items:center;gap:15px;padding:17px 26px;font-size:21px;font-weight:700;text-decoration:none;display:none}#web:hover{background:#fff}html[data-flat] #web{display:inline-flex}html[data-flat] .flat,#bats,#moon,main:has(#halloween:disabled) #halloween{display:none}html[data-haunted] #bats,html[data-haunted] #moon{display:block}html[data-haunted] #sun{display:none}html[data-haunted] #dusk stop:nth-child(2){stop-color:#f89c53}html[data-haunted] #dusk stop:nth-child(3){stop-color:#b93953}html[data-haunted] #dusk stop:nth-child(4){stop-color:#551c65}html[data-haunted] #dusk stop:nth-child(5){stop-color:#281955}html[data-haunted] h1 span,html[data-haunted] .kicker{color:var(--sun)}html[data-haunted] #enter,html[data-haunted] #bar{background:var(--sun)}html[data-haunted] #enter:enabled:hover{background:#fff}html[data-haunted] #halloween:enabled{color:#fff;background:#081831;border-color:#9aacbf}html[data-haunted] #halloween:enabled:hover{background:#2e4159}html[data-haunted] #halloween:before{display:none}.title{width:min(52%,550px);min-height:calc(1.88*clamp(70px,7.55vw,114px) + 237px);margin-top:clamp(52px,9vh,115px)}.kicker{letter-spacing:.18em;color:var(--pool);text-transform:uppercase;align-items:center;gap:13px;font-size:14px;font-weight:750;display:flex}.kicker:before{content:"";background:currentColor;width:36px;height:2px}h1{letter-spacing:-.064em;text-shadow:0 4px 30px #05163842;margin:18px 0 28px;font-size:clamp(70px,7.55vw,114px);font-weight:800;line-height:.94}h1 span{color:var(--pool);display:block}.two,.row,.scores{flex-wrap:wrap;gap:12px}button,summary{cursor:pointer;font:inherit;color:inherit;font-weight:600}button{border:1px solid var(--line);background:#11253e;border-radius:14px;min-height:50px;padding:12px 18px;transition:background .15s,color .15s}button[aria-pressed=true]{border-color:var(--pool);color:var(--pool);background:#0e343e}button:disabled{cursor:default;color:var(--ice)}[hidden]{display:none!important}button:enabled:hover,.flat:hover{color:#fff;background:#273e59;border-color:#fff}:focus-visible{outline-offset:4px;outline:3px solid #fff}.two button{letter-spacing:-.025em;border-radius:36px;min-height:68px;padding:14px 26px;font-size:23px;font-weight:730}#enter{color:#042338;background:var(--pool);border-color:#0000}#enter:enabled:after{content:"↗";margin-left:14px;font-size:1.05em}#enter:enabled:hover{background:#fff}#enter:disabled{display:none}#halloween{color:#ffcb93;background:#281e32;border-color:#faad6eaa}#halloween:hover{background:var(--sun);color:var(--night)}#halloween:before{content:"";border-radius:100%;width:.84em;height:.84em;margin-right:.55em;display:inline-block;transform:rotate(-15deg);box-shadow:inset .26em -.16em}.state{flex-direction:column;justify-content:center;gap:14px;max-width:388px;min-height:57px;display:flex}.track{background:#405572;border-radius:8px;height:7px;overflow:hidden}#bar{background:var(--pool);border-radius:6px;width:0;height:100%;transition:width .15s linear}p{margin:0}#say,#note{text-shadow:0 1px 4px #071429;font-variant-numeric:tabular-nums;font-size:18px;font-weight:550}#note{color:#ffd5b8;overflow-wrap:anywhere}.state:has(.track[hidden]) #say{color:#daebff;font-size:16px}.state:has(.track[hidden]) #say:before{content:"";background:var(--pool);border-radius:50%;width:9px;height:9px;margin:0 10px 1px 2px;display:inline-block}html[data-ready=failed] .track,.row:has(#when[hidden]){display:none}.row:has(#when) button{background:#0a1b36cc;min-height:44px;padding:8px 15px;font-size:16px}.lower{margin-top:-32px;padding-bottom:32px;position:relative}.settings[inert]{display:none}.settings{flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;margin-bottom:22px;display:flex}#sharp span{margin-right:8px;font-weight:600}.row{gap:9px}details,#results,footer{border-top:1px solid var(--line)}summary{gap:14px;padding:20px 0;font-size:22px;list-style:none}summary::-webkit-details-marker{display:none}summary svg{width:30px;color:var(--pool)}summary:after{content:"+";color:var(--ice);margin-left:auto;font-size:26px}details[open] summary:after{content:"−"}summary:hover{color:var(--pool)}.guide{color:var(--ice);grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 48px;padding:4px 0 26px;font-size:17px;display:grid}.guide b{color:#fff}#haunted{color:#ffd5b8;grid-column:1/-1}footer{color:#98aec9;padding:20px 0;font-size:14px;line-height:1.65}footer a{color:inherit}#results{padding:24px 0}h2{margin:0;font-size:26px}.run{padding:18px 0}.scores{align-items:baseline;gap:18px;font-size:20px}.scores b{color:var(--pool);font-variant-numeric:tabular-nums;font-size:32px}small{color:var(--ice);font-size:16px}@media (width>=1141px) and (height<=750px){.sky{width:min(76%,1020px);height:auto;top:50%;right:-3%;transform:translateY(-50%)}.title{margin-top:42px}.hero{padding-bottom:66px}}@media (width<=1140px){.sky{width:92%;height:auto;top:50%;right:-8%;transform:translateY(-50%)}.hero:before{background:linear-gradient(90deg,#07162f 0%,#07162fd9 23%,#0000 67%),linear-gradient(#071936 1%,#0000 23%)}.hero:after{background:linear-gradient(transparent 68%,var(--night) 94%)}.title{width:58%;min-height:368px;margin-top:46px}.two button{min-height:58px;padding:10px 20px;font-size:20px}.wrap{width:91%}.hero{padding-bottom:68px}}@media (width<=795px){.brand,.flat{gap:8px;font-size:15px}.flat{padding:9px 13px}.title{width:100%;min-height:0;margin-top:clamp(90px,32vw,185px)}.sky{width:119%;top:0;right:-18%;transform:none}.hero:before{background:linear-gradient(#071936cc,#0000 23%),linear-gradient(90deg,#071936 0%,#0000 60%)}.hero:after{background:linear-gradient(transparent min(32vw,225px),var(--night) min(70vw,454px))}.guide{grid-template-columns:1fr}h1{margin:12px 0 23px;font-size:clamp(49px,10vw,72px)}.two button{padding:10px 16px;font-size:18px}.kicker{font-size:12px}.row button{padding:10px 12px;font-size:16px}#sharp span{font-size:16px}.two{gap:9px}.state{max-width:100%}.wrap{width:90%}.brand svg{width:30px}}@media (width<=465px){#sharp span{flex-basis:100%}#web{font-size:18px}.two button{flex:auto;padding:8px 12px;font-size:17px}#enter:enabled:after{margin-left:5px}.flat{white-space:nowrap;font-size:14px}.sky{top:34px}.title{margin-top:calc(40vw + 6px)}}@media (width<=376px){.brand,.flat{font-size:13px}.brand{gap:5px}.brand svg{width:24px}.flat{padding:6px 10px}.flat svg{display:none}.row:has(#when) button{padding:8px 12px;font-size:15px}}@media (prefers-reduced-motion:reduce){button,#bar{transition:none}}</style>
+    <script type="module" crossorigin src="/universal-orlando/assets/quest-DeoOLynU.js"></script>
+    <link rel="modulepreload" crossorigin href="/universal-orlando/assets/three.core-CQy3YQN7.js">
+    <link rel="modulepreload" crossorigin href="/universal-orlando/assets/asset-route-BvRvbV4r.js">
+    <link rel="modulepreload" crossorigin href="/universal-orlando/assets/preload-helper-CUvUBS2P.js">
+    <link rel="modulepreload" crossorigin href="/universal-orlando/assets/gunzip-C-r3wVZs.js">
+  </head>
+  <body>
+    <div id="view" aria-hidden="true"></div>
+    <main>
+      <div class="hero">
+        <svg class="sky" viewBox="0 0 920 590" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="dusk" cx="57%" cy="73%" r="68%">
+              <stop stop-color="#ffe8a3"/><stop offset=".13" stop-color="#ffaf6c"/><stop offset=".32" stop-color="#f26874"/><stop offset=".49" stop-color="#77429c"/><stop offset=".77" stop-color="#18367b"/><stop offset="1" stop-color="#071936"/>
+            </radialGradient>
+            <linearGradient id="gold" x2=".25" y2="1"><stop stop-color="#fff4c4"/><stop offset=".52" stop-color="#ffbf63"/><stop offset="1" stop-color="#ce4f52"/></linearGradient>
+            <radialGradient id="sea" cx=".24" cy=".12" r=".91"><stop stop-color="#82f5fc"/><stop offset=".25" stop-color="#23a6ea"/><stop offset=".66" stop-color="#1756c6"/><stop offset=".92" stop-color="#192d84"/><stop offset="1" stop-color="#6944b9"/></radialGradient>
+            <linearGradient id="land" x2=".5" y2="1"><stop stop-color="#c1fffa"/><stop offset=".48" stop-color="#46dce8"/><stop offset="1" stop-color="#3389dd"/></linearGradient>
+            <linearGradient id="water" x2="0" y2="1"><stop stop-color="#935699"/><stop offset=".44" stop-color="#203778"/><stop offset="1" stop-color="#091831"/></linearGradient>
+            <linearGradient id="fade" x2="0" y2="1"><stop stop-color="#071429" stop-opacity="0"/><stop offset="1" stop-color="#071429"/></linearGradient>
+            <path id="spark" d="M0-10 1.7-1.7 10 0 1.7 1.7 0 10-1.7 1.7-10 0-1.7-1.7Z" fill="#ffefc8"/>
+            <path id="leaf" d="M0 0Q33-55 89-16Q64-26 52-18L46-22 49-17 38-17 31-21 35-16 28-15 26-19 25-13 14-9 9-12 11-8Z"/>
+            <g id="palm" fill="#0b1b3c">
+              <path d="M-6 213Q14 114 -3-3L3 0Q24 97 8 213Z"/>
+              <use href="#leaf"/><use href="#leaf" transform="rotate(39) scale(1.1)"/><use href="#leaf" transform="rotate(79) scale(.85)"/>
+              <use href="#leaf" transform="rotate(-38) scale(.77)"/><use href="#leaf" transform="scale(-1 1) rotate(-12)"/><use href="#leaf" transform="scale(-1 1) rotate(24)"/><use href="#leaf" transform="scale(-1 1) rotate(66) scale(.89)"/><use href="#leaf" transform="rotate(-85) scale(.61)"/>
+            </g>
+            <g id="tower">
+              <path fill="#482963" d="M0 0H14V-8H45V0H59V177H0Z"/>
+              <path fill="url(#gold)" d="M10 0H17V-8H43V0H49V177H10Z"/>
+              <path fill="#9f4364" d="M14 8H45V13H14ZM14 16H45V18H14ZM19 31H40V148H19Z"/>
+              <path fill="#feaf6c" d="M23 35H36V148H23Z"/><path fill="#ffef9f" d="M28 38H31V148H28Z"/>
+              <path d="M29-8V-42" stroke="#ffeab3" stroke-width="2"/><path fill="#ffcb83" d="M30-42Q41-46 59-39Q47-33 30-31Z"/>
+            </g>
+            <clipPath id="earth"><circle r="146"/></clipPath>
+          </defs>
+          <path fill="url(#dusk)" d="M0 0H920V534H0Z"/>
+          <defs><path id="bat" fill="#160f32" d="M-31-10q11-3 25 7l1-6 5 5 5-5 1 6q14-10 25-7-10 4-9 16-7-4-10 4-6-2-12 7-5-9-12-7-4-8-10-4 1-12-9-16Z"/></defs>
+          <g id="bats"><use href="#bat" transform="translate(385 231) rotate(-14)"/><use href="#bat" transform="translate(320 244) rotate(18) scale(.57)"/><use href="#bat" transform="translate(428 201) rotate(-25) scale(.48)"/><use href="#bat" transform="translate(785 188) rotate(-20) scale(.69)"/></g>
+          <path id="moon" d="M418 137A49 49 0 1 1 354 70A44 44 0 0 0 418 137" fill="#ffda94"/>
+          <circle id="sun" cx="437" cy="413" r="68" fill="#ffe0a1"/>
+          <g fill="#ffac85" opacity=".62">
+            <path d="M97 313H354L297 309Q264 286 229 302L215 301Q156 265 97 313ZM634 300H911Q837 265 824 278Q792 264 750 291Z"/>
+            <path d="M221 341H471L392 335 351 331ZM673 229H901L828 220Q789 210 747 226Z"/>
+          </g>
+          <g fill="#ffeac4">
+            <circle cx="402" cy="120" r="2"/><circle cx="341" cy="219" r="2"/><circle cx="659" cy="59" r="2"/><circle cx="291" cy="167" r="1.6"/><circle cx="732" cy="98" r="1.8"/><circle cx="820" cy="76" r="1.8"/><circle cx="521" cy="71" r="1.5"/>
+            <use href="#spark" x="405" y="177"/><use href="#spark" x="763" y="154"/><use href="#spark" x="316" y="96"/>
+          </g>
+          <path d="M227 202Q390 77 625 54" stroke="#9defff" opacity=".35"/><path d="M327 124Q382 90 489 67" stroke="#fff6d8" stroke-width="2"/><use href="#spark" x="489" y="67"/>
+          <path fill="#593268" d="M0 471L154 406H193V369H207V384H262V416H332V397H406V417H433V429H488V405H558V451H634V412H706V390H753V405H879V466Z"/>
+          <g stroke="#34265a" stroke-width="4"><path d="M665 430Q726 454 786 351T937 330" stroke-width="9"/><path d="M726 411V455M738 400V455M754 389V455M766 371V456M782 356V455M795 339V454M814 320V458M828 311V455M842 306V455M858 299V455M874 299V455M891 306V455"/></g>
+          <g transform="translate(253 303)">
+            <path d="M28 174V40Q120-9 212 40V174H177V114A57 57 0 0 0 63 114V174Z" fill="#603266"/>
+            <path d="M38 140V43Q120 0 201 43V160H187V115A67 67 0 0 0 53 115V160H38Z" fill="url(#gold)"/>
+            <path d="M43 51Q120 5 194 51" stroke="#a14a69" stroke-width="6"/><use href="#tower"/><use href="#tower" x="181"/>
+          </g>
+          <use href="#palm" transform="translate(231 294) scale(.85)"/>
+          <use href="#palm" transform="translate(823 265) scale(.98)"/>
+          <use href="#palm" transform="translate(878 222) scale(-1.32 1.32)"/>
+          <path fill="#111c45" d="M0 425L165 409 255 434 351 422 444 437 518 424 734 429 802 417 920 400V488H0Z"/>
+          <path fill="url(#water)" d="M0 470H920V590H0Z"/>
+          <path stroke="#ce79a5" stroke-width="3" d="M343 487H480M470 501H548M390 511H455M361 523H439M716 494H868M474 542H550M601 559H693"/>
+          <g transform="translate(593 278) rotate(-14)">
+            <ellipse rx="212" ry="44" stroke="#ffbe76" stroke-width="7"/>
+            <circle r="147" fill="url(#sea)" stroke="#ffdf9d" stroke-width="3"/>
+            <g clip-path="url(#earth)">
+              <path fill="url(#land)" d="M-170-125H-57L-37-105-29-98-6-116 14-110 27-96 10-81-8-78-18-64-5-54 8-60 17-54 34-55 45-43 14-41 1-30-9-16-5-4-11-2-20-13-31-11-35 2-24 14-14 8-4 17 4 15 15 26-9 22-33 12-47-5-60-10-83-33-97-63-118-70-130-81-150-85ZM1 21L16 15 41 24 52 39 71 47 62 68 51 73 38 90 27 94 13 113-1 127-12 124-7 103-3 91-8 73-20 62-26 43-13 30ZM39-141L97-130 77-110 52-99 40-78 25-83 27-105 16-115ZM122-67L147-82 163-11 118-15 101-25 107-42ZM120-5L150 3 171 47 128 91 104 67 99 51 81 36 90 13Z"/>
+              <g stroke="#dbfcff" stroke-width="1.4" opacity=".33">
+                <ellipse rx="146" ry="36"/><ellipse rx="146" ry="85"/><ellipse rx="51" ry="146"/><ellipse rx="111" ry="146"/><path d="M0-146V146M-146 0H146"/>
+              </g>
+              <path d="M-156 55Q28 191 131-98L160 147H-158" fill="#041952" opacity=".23"/>
+            </g>
+            <path d="M-212 0A212 44 0 0 0 212 0" stroke="url(#gold)" stroke-width="11"/>
+            <use href="#spark" transform="translate(162 28) scale(1.87)"/>
+          </g>
+          <path fill="#111d4c" stroke="#ffa571" stroke-width="4" d="M484 430Q598 417 702 430L714 451H474Z"/>
+          <path fill="#135993" d="M478 451H709L766 483H423Z"/>
+          <path stroke="#87ecff" stroke-width="3" d="M441 477L493 452M468 478L514 453M502 476L538 454M525 477L551 452M577 477L581 453M695 450L749 477M683 452L716 478M653 452L683 476M633 455L647 479"/>
+          <ellipse fill="#0e214f" cx="594" cy="482" rx="202" ry="13"/>
+          <path stroke="#7dddfc" d="M392 482Q587 463 796 482" stroke-width="4"/>
+          <path stroke="#ffcb89" stroke-width="3" d="M578 505H698M531 517H627M571 529H654M601 540H617"/>
+          <path fill="url(#fade)" d="M0 512H920V590H0Z"/>
+        </svg>
+        <div class="wrap">
+          <header>
+            <div class="brand">
+              <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <circle cx="22" cy="22" r="15"/><ellipse cx="22" cy="22" rx="6.5" ry="15" transform="rotate(-20 22 22)"/>
+                <path d="M7 21C-15 43 56 20 36 15" stroke-width="3"/>
+              </svg>
+              Universal Orlando 3D
+            </div>
+            <a class="flat" href="./?flat">Full game <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10h14m-7-7 7 7-7 7"/></svg></a>
+          </header>
+          <section class="title">
+            <div class="kicker">Quest edition</div>
+            <h1>Universal <span>Studios</span></h1>
+            <div class="two"><a id="web" href="./?flat">Play the full game <span aria-hidden="true">↗</span></a><button id="enter" disabled>Loading</button><button id="halloween" hidden>Halloween</button></div>
+            <div class="state">
+              <div class="track"><div id="bar"></div></div>
+              <p id="say" role="status">Preparing the park…</p>
+              <p id="note" role="alert" hidden></p>
+            </div>
+            <div class="row"><button id="when" hidden>Halloween by day</button><button id="trex" hidden>T. rex on</button></div>
+          </section>
+        </div>
+      </div>
+      <div class="wrap lower">
+        <div class="settings" role="group" aria-label="Visit settings" inert>
+          <div class="row"><button id="seat" aria-pressed="false" title="Raise your view to standing height">Seated off</button><button id="mute" aria-pressed="true">Music on</button></div>
+          <div class="row" id="sharp" role="group" aria-label="Sharpness"><span>Sharpness</span></div>
+        </div>
+        <section id="results" hidden></section>
+        <details>
+          <summary>
+            <svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M10 3Q5 3 4 9L2 18Q2 24 7 21L12 16H20L25 21Q30 24 30 18L28 9Q27 3 22 3ZM7 10H14M10.5 6.5V13.5M20 12H22M23 8H25"/></svg>
+            Controller guide
+          </summary>
+          <div class="guide">
+            <p><b>Left stick</b> walks where you look. Hold it in or squeeze the left grip to run.</p>
+            <p><b>Right stick</b> turns you in steps. Push forward to aim and release to jump there.</p>
+            <p id="trigger"><b>Right trigger</b> also aims a jump. Release to move.</p>
+            <p><b>Right grip</b> grabs a tourist. Let go to throw.</p>
+            <p><b>X or A</b> toggles the menu on your left wrist. Point with your right hand and press the trigger to select.</p>
+            <p><b>Seated mode</b> raises your view to standing height. Sharpness changes apply when you next enter VR.</p>
+            <p id="haunted"><b>Halloween</b> adds monsters by day or night. Shoot with the right trigger and press <b>B</b> to cycle weapons. Choose <b>Encounter</b> and <b>Summon</b> on the wrist. Face an open plaza for giants or the lagoon for water creatures. Hold the trigger to burn Stay Puft with the Proton Pack. It joins the weapon cycle until the fight ends. If you get caught, you return to the entrance. Turn on “Monsters leave me alone” on your wrist for a quieter visit.</p>
+          </div>
+        </details>
+        <footer>Free, fan-made experience. Map data © OpenStreetMap contributors. Sky and surfaces by Poly Haven and ambientCG (CC0). Recovery animations use data from mocap.cs.cmu.edu, funded by NSF EIA-0196217. Halloween models adapted from work by Truong CG Artist, 3DHaupt, Monster and DailyArt. See Settings in the <a href="./?flat">full game</a> for full credits and licenses.</footer>
+      </div>
+    </main>
+  </body>
+</html>

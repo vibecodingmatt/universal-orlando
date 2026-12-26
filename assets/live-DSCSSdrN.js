@@ -1,0 +1,1 @@
+var e=new WeakMap,t=new WeakMap;function n(e,n,r=1,i=Math.random()){let[a,o]=t.get(n)??[0,n.duration],s=new AudioBufferSourceNode(e,{buffer:n,loop:!0,playbackRate:r});return t.has(n)&&(s.loopStart=a,s.loopEnd=a+o),{src:s,from:a+i%1*o}}export{t as n,n as r,e as t};

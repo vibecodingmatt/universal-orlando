@@ -1,0 +1,1 @@
+import{t as e}from"./baked-place-E1yTy26R.js";import{t}from"./std-mat-DYu0WdQ6.js";import{t as n}from"./volcano-reef-place-Mhdeswyv.js";async function r(r){let i=await e({place:`vb-runamukka`,renderer:r.renderer,gltf:r.gltf,phone:r.phone,factory:t()}),a=n(i.group,!!r.phone);return r.scene.add(a),a.updateMatrixWorld(!0),{baked:i,group:a,update:()=>{}}}export{r as load};

@@ -1,0 +1,1 @@
+export{t as VolcanoSlides,n as travel}from"./volcano-slides-DTRuHoi1.js";

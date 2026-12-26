@@ -1,0 +1,1 @@
+import{t as e}from"./resort-section-DcZYvMX0.js";var t=t=>e(t,`cb-north`);export{t as load};

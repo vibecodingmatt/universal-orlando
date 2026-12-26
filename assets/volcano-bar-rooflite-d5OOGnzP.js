@@ -1,0 +1,1 @@
+import{a as e}from"./volcano-bar-roofs-Cq23ePDw.js";function t(t){return e(t,!0)}export{t as buildSection};

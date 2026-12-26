@@ -1,0 +1,1 @@
+export{n as Handback}from"./halloween-kill-scene-Dqb2MWeR.js";

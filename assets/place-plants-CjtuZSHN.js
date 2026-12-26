@@ -1,0 +1,1 @@
+export{t as standPlants}from"./place-plants-DHV4Lj3J.js";

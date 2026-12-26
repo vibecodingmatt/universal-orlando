@@ -1,0 +1,1 @@
+import{n as e}from"./toon-host-BzduuTaG.js";import{t}from"./ioa-toon-wossamotta-mats-CnOZ3nc5.js";var n=n=>e(`toon-wossamotta`,`ioa-toon-wossamotta`,n,e=>t(e.ground));export{n as load};

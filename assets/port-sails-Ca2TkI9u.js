@@ -1,0 +1,1 @@
+import{br as e}from"./three.core-C8XJ6eKg.js";var t=new e(47.069,16.093,608.809),n=new e(.025,0,.9997).normalize(),r=2.2,i=2*Math.PI;function a(e,a){let o=e.matrix.makeRotationAxis(n,.2+a*i*r/60),s=o.elements,{x:c,y:l,z:u}=t;o.setPosition(c-s[0]*c-s[4]*l-s[8]*u,l-s[1]*c-s[5]*l-s[9]*u,u-s[2]*c-s[6]*l-s[10]*u),e.matrixWorldNeedsUpdate=!0}export{a as turn};

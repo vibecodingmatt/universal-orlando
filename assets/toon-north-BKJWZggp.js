@@ -1,0 +1,1 @@
+import{n as e}from"./toon-host-BIDsgeOc.js";import{t}from"./ioa-toon-north-mats-qwgae7x8.js";var n=n=>e(`toon-north`,`ioa-toon-north`,n,()=>t());export{n as load};

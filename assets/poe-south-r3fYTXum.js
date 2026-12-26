@@ -1,0 +1,1 @@
+import{t as e}from"./poe-host-4Psvqa-k.js";var t=t=>e(`poe-south`,`south`,t);export{t as load};

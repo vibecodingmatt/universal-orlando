@@ -1,0 +1,1 @@
+import{t as e}from"./baked-place-E1yTy26R.js";import{t}from"./std-mat-DYu0WdQ6.js";import{t as n}from"./volcano-bambu-place-7X0OzITn.js";async function r(r){let i=await e({place:`vb-bambu`,renderer:r.renderer,gltf:r.gltf,phone:r.phone,factory:t()}),a=n(i.group,!!r.phone);return r.scene.add(a),a.updateMatrixWorld(!0),{baked:i,group:a,update:()=>{}}}export{r as load};

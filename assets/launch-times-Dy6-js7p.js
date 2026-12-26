@@ -1,0 +1,1 @@
+function e(e,t,n,r,i=12){let a=[],o=.3,s=-1,c=0,l=-1/0;for(let u=o;u<n-o;u+=.1){let n=e(u-o),d=e(u+o),f=e(u);(d-n+9.81*(t(u+o)-t(u-o))/Math.max(.5,f))/(2*o)>2.5?s<0&&(s=u,c=f):s>=0&&(f-c>=r&&s-l>=i&&a.push(l=s),s=-1)}return a}function t(e,t,n){let r=1/0;for(let i of e)r=Math.min(r,((i-t)%n+n)%n);return r}export{t as n,e as t};

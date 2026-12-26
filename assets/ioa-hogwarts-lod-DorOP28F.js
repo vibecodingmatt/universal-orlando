@@ -1,0 +1,1 @@
+import{xt as e}from"./three.core-D_ronSCV.js";var t=class extends e{update(e){e.isPerspectiveCamera&&super.update(e)}};export{t};

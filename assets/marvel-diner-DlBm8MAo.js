@@ -1,0 +1,1 @@
+import{t as e}from"./marvel-host-Do1L6r97.js";import{t}from"./ioa-marvel-diner-mats-U57tc82Z.js";var n=n=>e(`marvel-diner`,`ioa-marvel-diner`,e=>t(e),n);export{n as load};

@@ -1,0 +1,1 @@
+export{t as standPlants}from"./place-plants-DoabFx2S.js";

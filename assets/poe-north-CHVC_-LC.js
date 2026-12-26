@@ -1,0 +1,1 @@
+import{t as e}from"./poe-host-B57isK-o.js";var t=t=>e(`poe-north`,`north`,t);export{t as load};

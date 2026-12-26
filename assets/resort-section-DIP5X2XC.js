@@ -1,0 +1,1 @@
+import{tt as e}from"./three.core-D_ronSCV.js";import{s as t}from"./collision-DPNe6Cm0.js";function n(n,r,i){let a=new e;a.name=r;let o=i(a);n.add(a),a.updateMatrixWorld(!0);let s=!1;return{group:a,update(e,n,i){i&&!s&&(i.add(t(r,`scene`,o)),s=!0)}}}export{n as t};

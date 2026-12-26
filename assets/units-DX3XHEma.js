@@ -1,0 +1,1 @@
+var e=3.28084,t=1609.344,n=e=>e.toFixed(1).replace(/\.0$/,``),r=r=>r<t/4?`${r*e<100?Math.round(r*e):Math.round(r*e/10)*10} ft`:`${n(r/t)} mi`,i=(e,r)=>`${n(e/t)} / ${n(r/t)} mi`;export{i as n,r as t};

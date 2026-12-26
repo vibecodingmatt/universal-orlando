@@ -1,0 +1,1 @@
+export{i as openShell}from"./river-openings-BV-hqHu3.js";

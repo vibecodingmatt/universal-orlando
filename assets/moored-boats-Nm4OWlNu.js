@@ -1,0 +1,1 @@
+export{t as MooredBoats}from"./moored-boats-v_4A_J8d.js";

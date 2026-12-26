@@ -1,0 +1,1 @@
+export{t as FlameKit,n as FlameScene,r as G,i as TAU,a as W,o as lastOf,s as late,c as lookTo,l as meltable,u as melts,d as track,f as turnOf}from"./halloween-flame-scene-F_HYNcox.js";
